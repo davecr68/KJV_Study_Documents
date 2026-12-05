@@ -550,6 +550,28 @@ def _scripture_json(records: list[dict], ambiguous: list[dict]) -> None:
     (SITE / "scripture-index.json").write_text(text, encoding="utf-8")
 
 
+def _place_reader_media(fragment: str, slug: str, page_dir: Path) -> str:
+    """Copy pictures out of the publication folder and point the reader at those copies."""
+    prefix = f"publications/media/{slug}/"
+
+    def replace(match: re.Match) -> str:
+        attr, src = match.group(1), match.group(2)
+        if not src.startswith(prefix):
+            return match.group(0)
+        relative = Path(src[len(prefix):])
+        if relative.is_absolute() or ".." in relative.parts:
+            return match.group(0)
+        source = PUBLICATIONS / "media" / slug / relative
+        if not source.is_file():
+            return match.group(0)
+        target = page_dir / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+        return f'{attr}="{relative.as_posix()}"'
+
+    return re.sub(r'\b(src|href)="([^"]+)"', replace, fragment)
+
+
 def build_site(records: list[dict], ambiguous: list[dict]) -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -576,6 +598,7 @@ def build_site(records: list[dict], ambiguous: list[dict]) -> None:
         fragment = fragment_path.read_text(encoding="utf-8")
         page_dir = SITE / "documents" / record["slug"]
         page_dir.mkdir(parents=True)
+        fragment = _place_reader_media(fragment, record["slug"], page_dir)
         (page_dir / "index.html").write_text(_reader(record, fragment), encoding="utf-8")
     _copy_downloads(records)
     _search_index(records)
