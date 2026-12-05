@@ -1,0 +1,39 @@
+{
+  "categories": [
+    {
+      "id": "prophecy",
+      "title": "Prophecy",
+      "description": "Documents whose own titles or properties identify a prophetic book or a prophetic subject."
+    },
+    {
+      "id": "scripture-studies",
+      "title": "Scripture Studies",
+      "description": "Studies organized around a biblical book, passage, or a stated Scripture study."
+    },
+    {
+      "id": "word-studies",
+      "title": "Word Studies",
+      "description": "Studies organized around biblical words, lexical comparisons, or concordance work."
+    },
+    {
+      "id": "biblical-history",
+      "title": "Biblical History",
+      "description": "Studies whose titles address kings, nations, or the narrative history recorded in Scripture."
+    },
+    {
+      "id": "teachings-of-jesus",
+      "title": "Teachings of Jesus",
+      "description": "Studies whose titles address the recorded words or acts of Jesus."
+    },
+    {
+      "id": "historical-context",
+      "title": "Historical Context",
+      "description": "Studies whose titles address historical interpretation or historical setting."
+    },
+    {
+      "id": "thematic-studies",
+      "title": "Thematic Studies",
+      "description": "Studies organized around a stated biblical theme rather than a single book."
+    }
+  ]
+}

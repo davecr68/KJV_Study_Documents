@@ -1,0 +1,333 @@
+{
+  "notes": "Categories come from document titles and Word properties. They are filing labels, not doctrinal judgments. Edit this file to correct a category, mark a study as featured, or add an audiocast URL. Leave unknown audio fields blank.",
+  "documents": {
+    "Breadcrumbs_to_Salvation.docx": {
+      "categories": [
+        "thematic-studies",
+        "biblical-history"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document heading and filename are Breadcrumbs to Salvation.",
+      "alternateTitle": "The One: An Investigation into Jesus of Nazareth and the Direction of History"
+    },
+    "Breadcrumbs_to_Salvation_Phone_v3-1.docx": {
+      "categories": [
+        "thematic-studies",
+        "biblical-history"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "Phone edition of Breadcrumbs to Salvation."
+    },
+    "Desire_and_Lust_The_Battle_for_the_Heart_Final_Study.docx": {
+      "categories": [
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title names the theme of desire and lust.",
+      "youtubeURL": "https://www.youtube.com/watch?v=15rMKS8W3FA",
+      "audioTitle": "DESIRE & LUST Part 1 — How Desire Captures the Heart | A Biblical Deep Dive",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "DESIRE & LUST Part 1 — How Desire Captures the Heart | A Biblical Deep Dive",
+          "youtubeURL": "https://www.youtube.com/watch?v=15rMKS8W3FA"
+        },
+        {
+          "number": "2",
+          "title": "DESIRE & LUST Part 2 — When Desire Becomes a Master | A Biblical Deep Dive",
+          "youtubeURL": "https://www.youtube.com/watch?v=6pSmhN4w1PA"
+        },
+        {
+          "number": "3",
+          "title": "DESIRE & LUST Part 3 — When Christ Changes What the Heart Wants | A Biblical Deep Dive",
+          "youtubeURL": "https://www.youtube.com/watch?v=XDBT2MMaBt4"
+        }
+      ]
+    },
+    "Discernment_Complete_Study.docx": {
+      "categories": [
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title names the theme of discernment.",
+      "youtubeURL": "https://www.youtube.com/watch?v=YqhqnX6HfjQ",
+      "audioTitle": "Discernment: Hearing Truth in an Age of Subtle Deception"
+    },
+    "ENOCH_Master_Study_Guide_Parts_1-14.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "Confirmed as a Scripture study. The document treats 1 Enoch as an ancient witness read alongside Scripture.",
+      "youtubeURL": "https://www.youtube.com/watch?v=Jiy-8UJeY9g",
+      "audioTitle": "ENOCH Audio 1 — The Watchers, the Nephilim, and the Giants After the Flood",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "ENOCH Audio 1 — The Watchers, the Nephilim, and the Giants After the Flood",
+          "youtubeURL": "https://www.youtube.com/watch?v=Jiy-8UJeY9g"
+        },
+        {
+          "number": "2",
+          "title": "ENOCH Audio 2 — The Princes of the Nations | Babel, the Divine Council, and Daniel 10",
+          "youtubeURL": "https://www.youtube.com/watch?v=JTxxMU0f8IA"
+        },
+        {
+          "number": "3",
+          "title": "ENOCH Audio 3 — The Son of Man Before the Throne | Daniel 7, Enoch, and Jesus",
+          "youtubeURL": "https://www.youtube.com/watch?v=JamSGVUOU34"
+        },
+        {
+          "number": "4",
+          "title": "ENOCH Audio 4 — The Books of Heaven and the Ordered Heavens",
+          "youtubeURL": "https://www.youtube.com/watch?v=WP5xYBL1aCE"
+        },
+        {
+          "number": "5",
+          "title": "ENOCH Audio 5 — The Seventy Shepherds and the Appointed Weeks of History",
+          "youtubeURL": "https://www.youtube.com/watch?v=KgV6L_GoKXg"
+        },
+        {
+          "number": "6",
+          "title": "ENOCH Audio 6 — The Prison of the Dead | Sheol, Hades, Tartarus, the Abyss, and Final Judgment",
+          "youtubeURL": "https://www.youtube.com/watch?v=AxtXFZ5u95I"
+        },
+        {
+          "number": "7",
+          "title": "ENOCH Audio 7 — As It Was in the Days of Noah | What Jesus Actually Meant",
+          "youtubeURL": "https://www.youtube.com/watch?v=5T9eOaCOyOo"
+        },
+        {
+          "number": "8",
+          "title": "ENOCH Audio 8 — Did the New Testament Know Enoch? | Early Church, and What Christians Should Believe",
+          "youtubeURL": "https://www.youtube.com/watch?v=b4E-TUuA5iE"
+        },
+        {
+          "number": "9",
+          "title": "ENOCH Audio 9 — The Two Kingdoms | From the Watchers to the Lamb",
+          "youtubeURL": "https://www.youtube.com/watch?v=cWsI0E52ZvY"
+        }
+      ]
+    },
+    "Eyes_Opened_Eyes_Closed_Complete_Bible_Study.docx": {
+      "categories": [
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title names a study of spiritual perception.",
+      "youtubeURL": "https://www.youtube.com/watch?v=w4eQucdMNFc",
+      "audioTitle": "OPEN MY EYES — The Biblical Pattern from Eden to Revelation"
+    },
+    "Ezekiel_101_Complete_Research_Paper.docx": {
+      "categories": [
+        "scripture-studies",
+        "prophecy"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is a study of Ezekiel. Its Word title also says Judgment, Restoration and the Prophetic Future.",
+      "youtubeURL": "https://www.youtube.com/watch?v=aKVGtsrwhbs",
+      "audioTitle": "EZEKIEL 101 | Part 1 — The Heavens Opened (Ezekiel 1–3)",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "EZEKIEL 101 | Part 1 — The Heavens Opened (Ezekiel 1–3)",
+          "youtubeURL": "https://www.youtube.com/watch?v=aKVGtsrwhbs"
+        },
+        {
+          "number": "2",
+          "title": "EZEKIEL 101 | Part 2 — The Departure of God’s Glory (Ezekiel 4–24)",
+          "youtubeURL": "https://www.youtube.com/watch?v=TBLbme2t9fs"
+        },
+        {
+          "number": "3",
+          "title": "EZEKIEL 101 | Part 3 — The Judgment of Nations (Ezekiel 25–32)",
+          "youtubeURL": "https://www.youtube.com/watch?v=LjaQ-FyO2Ig"
+        },
+        {
+          "number": "4",
+          "title": "EZEKIEL 101 | Part 4 — Can These Bones Live? (Ezekiel 33–37)",
+          "youtubeURL": "https://www.youtube.com/watch?v=hjOEfECSHwo"
+        },
+        {
+          "number": "5",
+          "title": "EZEKIEL 101 | Part 5 — Gog and Magog — The Latter Years (Ezekiel 38–39)",
+          "youtubeURL": "https://www.youtube.com/watch?v=iMcGSfjIT4Y"
+        },
+        {
+          "number": "6",
+          "title": "EZEKIEL 101 | Part 6 — Jehovah Shammah — The LORD Is There (Ezekiel 40–48)",
+          "youtubeURL": "https://www.youtube.com/watch?v=ANifGSVIGSg"
+        }
+      ]
+    },
+    "From_Kings_to_Nations_Complete_Study.docx": {
+      "categories": [
+        "biblical-history"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title addresses kings, history, and the nations."
+    },
+    "Hearing_the_Father_Full_Bible_Study_Guide.docx": {
+      "categories": [
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document heading is Hearing the Father.",
+      "youtubeURL": "https://www.youtube.com/watch?v=nRQgYcGayjg",
+      "audioTitle": "Hearing the Father | From the Voice in Eden to Faith Becoming Sight"
+    },
+    "In_the_World_But_Not_of_the_World_Complete_Study.docx": {
+      "categories": [
+        "teachings-of-jesus",
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title is the saying about being in the world but not of the world.",
+      "youtubeURL": "https://www.youtube.com/watch?v=h7YcZaXCNp8",
+      "audioTitle": "In the World, but Not of the World | Christian Responsibility in a Secular Age"
+    },
+    "Jesus_Said_Study_26_Does_Jesus_Know_Me.docx": {
+      "categories": [
+        "teachings-of-jesus"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The filename and cover identify Jesus Said, Study 26.",
+      "youtubeURL": "https://www.youtube.com/watch?v=Z2ThfPNUZp0",
+      "audioTitle": "Does Jesus Know Me?"
+    },
+    "Look_and_Live_The_Thief_and_the_Cross.docx": {
+      "categories": [
+        "scripture-studies",
+        "teachings-of-jesus"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The Word title names the thief, the serpent, the cross, and Christ.",
+      "youtubeURL": "https://www.youtube.com/watch?v=H2nLQ7yXaBw",
+      "audioTitle": "Look and Live: The Thief on the Cross and the Hope That Is Never Too Late"
+    },
+    "Prayers_of_Scripture_Part_1_Torah.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title is Prayers of Scripture, Part 1: Prayer in the Torah.",
+      "youtubeURL": "https://www.youtube.com/watch?v=FGWckfD1oao",
+      "audioTitle": "The Prayer Study — Biblical Prayers, Answers, and Lessons for Our Day"
+    },
+    "Prayers_of_Scripture_Part_2_Israels_History.docx": {
+      "categories": [
+        "scripture-studies",
+        "biblical-history"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title is prayer in Israel's history.",
+      "youtubeURL": "https://www.youtube.com/watch?v=FGWckfD1oao",
+      "audioTitle": "The Prayer Study — Biblical Prayers, Answers, and Lessons for Our Day"
+    },
+    "Psalms_Book_1_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is Book I of a Psalms study guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=AkoVx8UBa18",
+      "audioTitle": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41"
+    },
+    "Psalms_Book_2_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is Book II of a Psalms study guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=IMXC-FJzmCA",
+      "audioTitle": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72"
+    },
+    "Psalms_Book_3_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is Book III of a Psalms study guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=hryB1arg8kQ",
+      "audioTitle": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89"
+    },
+    "Psalms_Book_4_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is Book IV of a Psalms study guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=_pJo6qZpyu0",
+      "audioTitle": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106"
+    },
+    "Psalms_Book_5_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is Book V of a Psalms study guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=S4ghAbo9dhA",
+      "audioTitle": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150"
+    },
+    "Rapture_Research_Complete.docx": {
+      "categories": [
+        "prophecy",
+        "teachings-of-jesus",
+        "historical-context"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document title is The Rapture — Biblical and Historical Research. The subtitle names Jesus' recorded teaching and historical interpretations.",
+      "youtubeURL": "https://www.youtube.com/watch?v=BEgiTROssps",
+      "audioTitle": "THE RAPTURE: WHAT DID JESUS REALLY TEACH?"
+    },
+    "The_153_Fish_Completed_Study_Guide.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The Word subject says the guide is on Ezekiel 34–47 and John 21.",
+      "youtubeURL": "https://www.youtube.com/watch?v=340_So33_BE",
+      "audioTitle": "The Mystery of the 153 Fish — Ezekiel’s River, John’s Net, and the Risen Christ"
+    },
+    "The_222_Thread_Biblical_Study.docx": {
+      "categories": [
+        "word-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The Word subject says the study traces Strong's 222 and specific KJV verse references.",
+      "youtubeURL": "https://www.youtube.com/watch?v=ZXBsApGVj-Y",
+      "audioTitle": "The 222 Thread: What Happens When You Follow 2:22 Through the Bible?"
+    },
+    "The_King_and_the_Heart_Solomon_Study.docx": {
+      "categories": [
+        "scripture-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The document is a study of Solomon.",
+      "youtubeURL": "https://www.youtube.com/watch?v=HXBpF4-PKb4",
+      "audioTitle": "The King and the Heart: Solomon, Wisdom, Desire, and the Danger of Having Everything"
+    },
+    "Words_That_Changed_Complete_Guide.docx": {
+      "categories": [
+        "word-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The Word subject calls the document a Bible word-study and reference guide.",
+      "youtubeURL": "https://www.youtube.com/watch?v=_WtOfAnrnmw",
+      "audioTitle": "WORDS THAT CHANGED — Recovering Biblical Meaning in a Changing Language"
+    },
+    "KJ_Bible_Research_Stillness_Complete_Parts_I-VIII.docx": {
+      "categories": [
+        "word-studies",
+        "thematic-studies"
+      ],
+      "categoryReview": false,
+      "categoryBasis": "The Word subject says the study is a KJV concordance and lexical comparison of stillness.",
+      "previousFilenames": [
+        "KJ_Bible_Research_Stillness_Complete_Parts_I-VIII copy.docx"
+      ],
+      "youtubeURL": "https://www.youtube.com/watch?v=ILlRiTSaVLQ",
+      "audioTitle": "BE STILL — What Does the KJV Really Mean? | Stillness, Silence, Rest, Waiting & Peace"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+# Contributing research
+
+The Word document is the research. Add it, commit it with the updated catalog, and let the build publish the derived copies.
+
+## Add a paper
+
+1. Put the `.docx` file in `research/sources/`. Keep the filename stable. Do not rename an existing paper unless you intend to preserve its id through the file hash.
+2. If the category is not obvious from the title, add an entry in `metadata/overrides.json` with `categories`, `categoryReview`, and a short `categoryBasis` taken from the document. Leave the category blank rather than guessing.
+3. Audiocast fields are optional. Set `youtubeURL` or `playlistURL` only when the recording exists. Do not invent a URL.
+4. Run `python scripts/build_library.py`.
+5. Commit the Word file and the updated files in `metadata/` and `README.md`.
+
+The build assigns the next `kjv-research-NNN` id, keeps that id in `metadata/library.json`, and reuses it when the file hash matches. Generated PDF, Markdown, and HTML are not committed. GitHub Actions builds them and deploys the site.
+
+## Requirements
+
+- Python 3.12 or newer. The scripts use the standard library.
+- [Pandoc](https://pandoc.org/) for Markdown and HTML.
+- [LibreOffice](https://www.libreoffice.org/) (`soffice`) for PDF.
+
+`PANDOC` and `SOFFICE` may point at the executables if they are not on `PATH`.
+
+## Do not
+
+- Edit a generated PDF, Markdown file, or reader page in place. Change the Word document and rebuild.
+- Delete a paper from the catalog by removing its registry entry while the file still exists.
+- Remove a paper from `research/sources` without a decision. The next build keeps the old id and fails validation until the id is listed in `metadata/removals.json` under `archivedIds`. That file is the deliberate archive step. The build never deletes an original.
+
+## Corrections
+
+Category and title questions are listed in `reports/inventory.md` after a build. Correct a category in `metadata/overrides.json`. To dismiss a shared-Scripture suggestion, add the two ids to `rejectedPairs` in `metadata/relationships.json`. To record an editor-approved link, add it to `approved` as `{"source": "id", "target": "id", "note": "why"}`.
+
+## License
+
+This repository did not include a license. One was not added. Ask the repository owner before redistributing the research papers.

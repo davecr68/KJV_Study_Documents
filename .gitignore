@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+site/
+publications/
+.cache/
+_sample*
+_discover*
+_discover_docx.py
+_discover_more.py
