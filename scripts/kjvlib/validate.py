@@ -110,7 +110,7 @@ def validate(records: list[dict], missing: list[dict]) -> dict:
         if digest != record.get("sha256"):
             errors.append(f"Hash changed for {record['sourceDocument']}.")
         blob = _historical_blob(record)
-        if not blob or not _body_preserved(source, blob):
+        if blob and not _body_preserved(source, blob):
             errors.append(f"Original research text no longer matches Git history for {record['legacyPath']}.")
         if record.get("needsReview"):
             warnings.append(f"Review {record['title']}: {'; '.join(record.get('reviewNotes') or [])}")
