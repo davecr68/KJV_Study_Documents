@@ -176,10 +176,16 @@ try {{
 <main id="content">{body}</main>
 <footer class="site-footer"><div class="wrap"><span>Research documents are study resources. Scripture quotations remain the King James Version text of the source papers.</span><a href="{esc(href(depth, "about/"))}">Research approach and disclaimer</a></div></footer>
 <script src="{esc(href(depth, "assets/js/theme.js"))}"></script>
+<script src="{esc(href(depth, "assets/js/player.js"))}"></script>
 {script_tags}
 </body>
 </html>
 """
+
+
+def _audiocast_anchor(url: str, text: str, label: str, class_name: str = "") -> str:
+    class_attr = f' class="{class_name}"' if class_name else ""
+    return f'<a{class_attr} href="{esc(url)}" data-audiocast="{esc(label)}">{esc(text)}</a>'
 
 
 def _format_links(record: dict, depth: int) -> str:
@@ -191,7 +197,9 @@ def _format_links(record: dict, depth: int) -> str:
     if record.get("formats", {}).get("html"):
         links.append(f'<a href="{esc(href(depth, "documents/" + record["slug"] + "/"))}">Read</a>')
     if record.get("youtubeURL") or record.get("episodes"):
-        links.append(f'<a href="{esc(record.get("youtubeURL") or record["episodes"][0]["youtubeURL"])}">Audiocast</a>')
+        url = record.get("youtubeURL") or record["episodes"][0]["youtubeURL"]
+        label = record.get("audioTitle") or record.get("title") or "Research audiocast"
+        links.append(_audiocast_anchor(url, "Audiocast", label))
     return "".join(links)
 
 
@@ -202,18 +210,21 @@ def _audio_block(record: dict) -> str:
         return ""
     parts: list[str] = []
     if url:
+        label = record.get("audioTitle") or record.get("title") or "Research audiocast"
         parts.append(
-            f'<p><a class="button button-solid" href="{esc(url)}">Listen to Research Audiocast</a></p>'
+            f'<p>{_audiocast_anchor(url, "Listen to Research Audiocast", label, "button button-solid")}</p>'
         )
     if record.get("audioTitle") and len(episodes) < 2:
         parts.append(f'<p class="fine">{esc(record["audioTitle"])}</p>')
     if len(episodes) > 1:
         items = "".join(
-            f'<li><a href="{esc(item["youtubeURL"])}">{esc(item["title"])}</a></li>' for item in episodes
+            f'<li>{_audiocast_anchor(item["youtubeURL"], item["title"], item["title"])}</li>' for item in episodes
         )
         parts.append(f"<ol class=\"episode-list\">{items}</ol>")
     if record.get("playlistURL"):
-        parts.append(f'<p><a href="{esc(record["playlistURL"])}">Audiocast playlist</a></p>')
+        parts.append(
+            f'<p>{_audiocast_anchor(record["playlistURL"], "Audiocast playlist", "Audiocast playlist")}</p>'
+        )
     return "".join(parts)
 
 
@@ -401,13 +412,13 @@ def _audiocast_notes() -> tuple[str, str]:
     playlist_html = ""
     if playlist:
         title = data.get("playlistTitle") or "Research audiocast playlist"
-        playlist_html = f'<p><a href="{esc(playlist)}">{esc(title)}</a> on YouTube.</p>'
+        playlist_html = f'<p>{_audiocast_anchor(playlist, title, title)} on YouTube.</p>'
     items = []
     for item in data.get("unmatched") or []:
         url = (item.get("youtubeURL") or "").strip()
         title = (item.get("title") or "").strip()
         if url and title:
-            items.append(f'<li><a href="{esc(url)}">{esc(title)}</a></li>')
+            items.append(f'<li>{_audiocast_anchor(url, title, title)}</li>')
     unmatched_html = ""
     if items:
         unmatched_html = (
@@ -453,7 +464,7 @@ def _about() -> str:
   <p>The index recognizes book names, common abbreviations, numbered books, chapters, and verse ranges. Wording in the paper is kept for display. References that fall outside a book's chapter or verse range are kept out of the public index and listed for review. Shared references can suggest another study to read. Those suggestions are not claims that the studies reach the same conclusion.</p>
   <h2>Audiocasts</h2>
   {playlist_html}
-  <p>A listen button appears on a paper when a recording on that playlist matches the paper. Papers without a matching recording stay in the library. The builder does not invent audio links.</p>
+  <p>A listen button appears on a paper when a recording on that playlist matches the paper. Choosing a recording opens a small player on this page, so the study stays open. Papers without a matching recording stay in the library. The builder does not invent audio links.</p>
   {unmatched_html}
   <h2>License</h2>
   <p>The research may be downloaded and used freely under the Creative Commons Attribution 4.0 International License. Credit David Cross when you share or adapt it. Scripture quotations remain the King James Version text of the papers.</p>

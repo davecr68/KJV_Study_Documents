@@ -323,8 +323,63 @@ html[data-side="closed"] .doc-side .frame-tab {
   .hero { padding-top: 1.2rem; }
 }
 
+.audio-dock {
+  position: fixed;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  z-index: 30;
+  width: min(22rem, calc(100vw - 1.5rem));
+  background: var(--paper-raised);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  box-shadow: 0 14px 36px rgba(20, 16, 10, 0.28);
+  overflow: hidden;
+}
+.audio-dock[hidden] { display: none; }
+.audio-dock-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.6rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-family: var(--sans);
+  font-size: 0.82rem;
+}
+.audio-dock-title {
+  margin: 0;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.audio-dock-open,
+.audio-dock-close {
+  flex: none;
+  margin: 0;
+  padding: 0.1rem 0.15rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+}
+.audio-dock-frame {
+  aspect-ratio: 16 / 9;
+  background: #111;
+}
+.audio-dock-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
 @media print {
-  .site-header, .reader-toolbar, .toc, .doc-side, .site-footer, .no-print { display: none !important; }
+  .site-header, .reader-toolbar, .toc, .doc-side, .site-footer, .audio-dock, .no-print { display: none !important; }
   body { background: #fff; color: #000; }
   .document { font-size: 12pt; max-width: none; }
   a { color: #000; text-decoration: none; }
