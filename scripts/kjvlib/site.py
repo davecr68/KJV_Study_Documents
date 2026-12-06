@@ -115,7 +115,7 @@ def heading_items(fragment: str) -> list[dict]:
         if not found:
             continue
         items.append({"level": int(match.group(1)), "id": found.group(1), "text": text})
-    return items[:80]
+    return items
 
 
 def _categories() -> list[dict]:
@@ -150,6 +150,19 @@ try {{
   var fontScale = localStorage.getItem("kjv-font");
   if (fontScale) document.documentElement.style.setProperty("--reader-scale", fontScale);
 }} catch (error) {{}}
+(function () {{
+  var tocState = "open";
+  var sideState = "open";
+  try {{
+    var wide = window.matchMedia("(min-width: 861px)").matches;
+    var tocStored = localStorage.getItem("kjv-toc");
+    var sideStored = localStorage.getItem("kjv-side");
+    tocState = tocStored === "open" || tocStored === "closed" ? tocStored : (wide ? "open" : "closed");
+    sideState = sideStored === "open" || sideStored === "closed" ? sideStored : (wide ? "open" : "closed");
+  }} catch (error) {{}}
+  document.documentElement.setAttribute("data-toc", tocState);
+  document.documentElement.setAttribute("data-side", sideState);
+}})();
 </script>
 <link rel="stylesheet" href="{esc(href(depth, "assets/css/site.css"))}">
 </head>
@@ -410,9 +423,28 @@ def _about() -> str:
 <div class="wrap" style="margin:1.5rem auto 3rem;max-width:74ch;">
   <h1>About this library</h1>
   <p>This repository contains a growing collection of Bible research studies based primarily on the King James Version (KJV) of the Holy Bible. The purpose of the library is to provide accessible research materials for individuals who wish to investigate biblical subjects, compare Scripture with Scripture, and develop a more complete understanding of God's Word.</p>
-  <h2>Research approach</h2>
-  <p>Each study investigates a particular biblical subject through careful examination of the available evidence. Depending on the subject, research may include the King James Version, Scripture cross-references, original languages, Strong's Concordance, historical context, ancient manuscripts, historical writings, the words of Jesus, and theological interpretations.</p>
-  <p>The studies strive to distinguish between what Scripture explicitly states, what can reasonably be understood from its immediate and broader context, what historical and linguistic evidence contributes, and what represents theological interpretation, tradition, or speculation.</p>
+  <h2>About this research library</h2>
+  <p>Each study investigates a particular biblical subject through careful examination of the available evidence.</p>
+  <p>Depending on the subject, research may include:</p>
+  <ul>
+    <li><strong>King James Version (KJV):</strong> Examination of relevant biblical passages and their surrounding context.</li>
+    <li><strong>Scripture cross-references:</strong> Comparisons of related passages throughout the Old and New Testaments.</li>
+    <li><strong>Original languages:</strong> Hebrew, Aramaic, and Greek word definitions, usage, and linguistic comparisons.</li>
+    <li><strong>Strong's Concordance:</strong> References to original-language terms and their appearances throughout Scripture.</li>
+    <li><strong>Historical context:</strong> Cultural, geographical, and historical background relevant to the biblical text.</li>
+    <li><strong>Ancient manuscripts:</strong> Examination of early textual witnesses when relevant.</li>
+    <li><strong>Historical writings:</strong> References to ancient Jewish, Christian, and other historical literature when appropriate.</li>
+    <li><strong>The words of Jesus:</strong> Special attention to the direct teachings and statements of Jesus Christ.</li>
+    <li><strong>Theological interpretations:</strong> Examination of different perspectives while distinguishing interpretation from what Scripture explicitly states.</li>
+  </ul>
+  <h2>Our research approach</h2>
+  <p>We strive to distinguish between:</p>
+  <ol>
+    <li>What Scripture explicitly states.</li>
+    <li>What can reasonably be understood from its immediate and broader context.</li>
+    <li>What historical and linguistic evidence contributes to our understanding.</li>
+    <li>What represents theological interpretation, tradition, or speculation.</li>
+  </ol>
   <p>The goal is not to impose a predetermined theological conclusion but to encourage careful study and thoughtful consideration of the biblical record.</p>
   <h2>How publication works</h2>
   <p>The Word document in <code>research/sources</code> is the authoritative copy. PDF, Markdown, and the online reader are generated from it. The builder does not rewrite quotations or research conclusions. A generated file that fails conversion checks is left unpublished.</p>
@@ -463,13 +495,19 @@ def _reader(record: dict, fragment: str) -> str:
     if record.get("alternateTitle"):
         alternate = f'<p class="fine">Also titled: {esc(record["alternateTitle"])}</p>'
     source = href(2, "downloads/docx/" + record["slug"] + ".docx")
-    side = f"""<aside class="doc-side">
-      <h2>Formats</h2>
-      <div class="download-row">{_format_links(record, 2)}</div>
-      <p class="fine"><a href="{esc(source)}">Authoritative Word document</a></p>
-      {audio}
-      {ref_block}
-      {related_block}
+    side = f"""<aside class="doc-side" id="doc-side">
+      <button type="button" class="frame-tab" data-panel="side" aria-controls="doc-side">Formats</button>
+      <div class="frame-body">
+        <div class="panel-bar">
+          <h2>Formats</h2>
+          <button type="button" class="panel-close" data-panel="side" aria-controls="doc-side">Hide</button>
+        </div>
+        <div class="download-row">{_format_links(record, 2)}</div>
+        <p class="fine"><a href="{esc(source)}">Authoritative Word document</a></p>
+        {audio}
+        {ref_block}
+        {related_block}
+      </div>
     </aside>"""
     dates = []
     if record.get("dateAdded"):
@@ -480,20 +518,32 @@ def _reader(record: dict, fragment: str) -> str:
         dates.append("Source property modified " + record["sourceModified"][:10])
     date_line = f'<p class="fine">{esc(" · ".join(dates))}</p>' if dates else ""
     body = f"""
-<header class="doc-title">
-  <p class="kicker">{esc(record.get("category") or "Research")}</p>
-  <h1>{esc(record["title"])}</h1>
-  {subtitle}{description}{alternate}{date_line}
-</header>
-<div class="reader-toolbar">
-  <button type="button" id="toc-toggle" aria-expanded="false">Contents</button>
-  <button type="button" id="font-down" aria-label="Decrease text size">A−</button>
-  <button type="button" id="font-up" aria-label="Increase text size">A+</button>
-  <button type="button" id="print-doc">Print</button>
-</div>
 <div class="reader-layout">
-  <nav class="toc" aria-label="Contents"><strong>Contents</strong><ol>{toc_html}</ol></nav>
-  <article class="document">{decorated}</article>
+  <nav class="toc" id="doc-toc" aria-label="Contents">
+    <button type="button" class="frame-tab" data-panel="toc" aria-controls="doc-toc">Contents</button>
+    <div class="frame-body">
+      <div class="panel-bar">
+        <strong>Contents</strong>
+        <button type="button" class="panel-close" data-panel="toc" aria-controls="doc-toc">Hide</button>
+      </div>
+      <ol>{toc_html}</ol>
+    </div>
+  </nav>
+  <div class="reader-main">
+    <header class="doc-title">
+      <p class="kicker">{esc(record.get("category") or "Research")}</p>
+      <h1>{esc(record["title"])}</h1>
+      {subtitle}{description}{alternate}{date_line}
+    </header>
+    <div class="reader-toolbar">
+      <button type="button" id="toc-toggle" data-panel="toc" aria-expanded="true" aria-controls="doc-toc">Contents</button>
+      <button type="button" id="side-toggle" data-panel="side" aria-expanded="true" aria-controls="doc-side">Formats</button>
+      <button type="button" id="font-down" aria-label="Decrease text size">A−</button>
+      <button type="button" id="font-up" aria-label="Increase text size">A+</button>
+      <button type="button" id="print-doc">Print</button>
+    </div>
+    <article class="document">{decorated}</article>
+  </div>
   {side}
 </div>"""
     return _page(record["title"], 2, body, "", ["reader.js"])

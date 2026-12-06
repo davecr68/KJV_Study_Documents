@@ -1,7 +1,6 @@
 (function () {
   var root = document.documentElement;
   var layout = document.querySelector(".reader-layout");
-  var toggle = document.getElementById("toc-toggle");
   var down = document.getElementById("font-down");
   var up = document.getElementById("font-up");
   var printButton = document.getElementById("print-doc");
@@ -20,17 +19,38 @@
   if (down) down.addEventListener("click", function () { setScale(scale() - 0.1); });
   if (up) up.addEventListener("click", function () { setScale(scale() + 0.1); });
   if (printButton) printButton.addEventListener("click", function () { window.print(); });
-  if (toggle && layout) {
-    toggle.addEventListener("click", function () {
-      var open = layout.classList.toggle("toc-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
-      try { localStorage.setItem("kjv-toc", open ? "open" : "closed"); } catch (error) {}
-    });
-    var stored = "";
-    try { stored = localStorage.getItem("kjv-toc") || ""; } catch (error) {}
-    var wide = window.matchMedia("(min-width: 861px)").matches;
-    var openNow = stored ? stored === "open" : wide;
-    layout.classList.toggle("toc-open", openNow);
-    toggle.setAttribute("aria-expanded", openNow ? "true" : "false");
+  if (!layout) return;
+
+  var panels = {
+    toc: { attr: "data-toc", storage: "kjv-toc" },
+    side: { attr: "data-side", storage: "kjv-side" }
+  };
+
+  function isOpen(name) {
+    return root.getAttribute(panels[name].attr) !== "closed";
   }
+
+  function syncButtons(name) {
+    var open = isOpen(name);
+    document.querySelectorAll('[data-panel="' + name + '"]').forEach(function (button) {
+      button.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  function setOpen(name, open) {
+    var panel = panels[name];
+    root.setAttribute(panel.attr, open ? "open" : "closed");
+    try { localStorage.setItem(panel.storage, open ? "open" : "closed"); } catch (error) {}
+    syncButtons(name);
+  }
+
+  Object.keys(panels).forEach(function (name) {
+    syncButtons(name);
+    document.querySelectorAll('[data-panel="' + name + '"]').forEach(function (button) {
+      button.addEventListener("click", function () {
+        var hide = button.classList.contains("panel-close");
+        setOpen(name, hide ? false : !isOpen(name));
+      });
+    });
+  });
 })();

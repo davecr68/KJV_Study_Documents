@@ -30,6 +30,12 @@ The build assigns the next `kjv-research-NNN` id, keeps that id in `metadata/lib
 
 Category and title questions are listed in `reports/inventory.md` after a build. Correct a category in `metadata/overrides.json`. To dismiss a shared-Scripture suggestion, add the two ids to `rejectedPairs` in `metadata/relationships.json`. To record an editor-approved link, add it to `approved` as `{"source": "id", "target": "id", "note": "why"}`.
 
+## Research approach
+
+The section **Our Research Approach** in `README.md` is the library's statement of method. The About page repeats it. If that statement changes, change both places together. Do not replace it with a summary.
+
 ## License
 
-This repository did not include a license. One was not added. Ask the repository owner before redistributing the research papers.
+The research is licensed under Creative Commons Attribution 4.0 International. See `LICENSE`. Anyone may download and use it, including commercially, and may adapt it. Credit David Cross, link to the license, and note changes when you share or adapt a paper.
+
+This license covers the author's research and the library's explanatory text. It does not add a copyright claim to the King James Version text quoted in the papers.
