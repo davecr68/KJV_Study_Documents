@@ -1,8 +1,8 @@
 # Validation summary
 
-- Documents: 38
-- Published readers: 38
-- Internal links resolved: 5482
+- Documents: 39
+- Published readers: 39
+- Internal links resolved: 5721
 - Errors: 0
 - Warnings: 0
 

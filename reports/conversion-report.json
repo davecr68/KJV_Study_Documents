@@ -28,25 +28,18 @@
     "errors": []
   },
   {
-    "id": "kjv-research-034",
-    "source": "research/sources/Daniel_Faithful_in_Babylon_Waiting_for_the_Kingdom_Full_Study_Guide.docx",
-    "sha256": "66ddd6e5f111c6478f1f6ef244e847b8f01d80d478fcc019fad8e7b1225ab360",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "warnings": [],
-    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 1.0,
-    "tablesExpected": 44,
-    "tablesFound": 44,
-    "media": [],
-    "skipped": false,
+    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.pdf"
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.pdf",
+    "errors": []
   },
   {
     "converterVersion": "1",
@@ -105,25 +98,18 @@
     "errors": []
   },
   {
-    "id": "kjv-research-035",
-    "source": "research/sources/Ephesians_Full_Study_WITH_6_Chapter_Word_Study.docx",
-    "sha256": "a2c15cb98d403e8242ac1ac0d1649266ae8fcab8b3b5b453f82e2c2aa6bf14db",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "warnings": [],
-    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 0.999,
-    "tablesExpected": 0,
-    "tablesFound": 0,
-    "media": [],
-    "skipped": false,
+    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\ephesians-full-study-with-6-chapter-word-study.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\ephesians-full-study-with-6-chapter-word-study.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\ephesians-full-study-with-6-chapter-word-study.pdf"
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\ephesians-full-study-with-6-chapter-word-study.pdf",
+    "errors": []
   },
   {
     "converterVersion": "1",
@@ -182,25 +168,18 @@
     "errors": []
   },
   {
-    "id": "kjv-research-036",
-    "source": "research/sources/Hebrews_and_Romans_One_Gospel_Two_Great_Arguments_Full_Study_Guide.docx",
-    "sha256": "9a4f4b4205ea7dbc181d0ecbbd3985f472c1bb700a7efc854ad7a6c942304497",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "warnings": [],
-    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 1.0,
-    "tablesExpected": 18,
-    "tablesFound": 18,
-    "media": [],
-    "skipped": false,
+    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\hebrews-and-romans-one-gospel-two-great-arguments-full-study-guide.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\hebrews-and-romans-one-gospel-two-great-arguments-full-study-guide.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\hebrews-and-romans-one-gospel-two-great-arguments-full-study-guide.pdf"
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\hebrews-and-romans-one-gospel-two-great-arguments-full-study-guide.pdf",
+    "errors": []
   },
   {
     "converterVersion": "1",
@@ -271,6 +250,27 @@
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\kj-bible-research-stillness-complete-parts-i-viii.md",
     "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\kj-bible-research-stillness-complete-parts-i-viii.pdf",
     "errors": []
+  },
+  {
+    "id": "kjv-research-039",
+    "source": "research/sources/KJV_Prophecy_Watch_Core_v2.0_PW000.docx",
+    "sha256": "0cb40aaaf453e35e6b7b8713704c818f1dd5745b025c75f1f69d2dd474bf0819",
+    "converterVersion": "1",
+    "pandocVersion": "pandoc 3.14",
+    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
+    "htmlOk": true,
+    "markdownOk": true,
+    "pdfOk": true,
+    "htmlRatio": 1.0,
+    "tablesExpected": 22,
+    "tablesFound": 22,
+    "media": [],
+    "skipped": false,
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\kjv-prophecy-watch-core-v2-0-pw000.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\kjv-prophecy-watch-core-v2-0-pw000.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\kjv-prophecy-watch-core-v2-0-pw000.pdf"
   },
   {
     "converterVersion": "1",
@@ -413,18 +413,25 @@
     "errors": []
   },
   {
+    "id": "kjv-research-031",
+    "source": "research/sources/PW000_What_Scripture_Tells_Us_to_Watch_Source.docx",
+    "sha256": "f494216ba554fb43441e68b50a934c5c71b43e9e69252787109601f2f85d4f4c",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 1.0,
-    "skipped": true,
+    "tablesExpected": 20,
+    "tablesFound": 20,
+    "media": [],
+    "skipped": false,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\pw000-what-scripture-tells-us-to-watch-source.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\pw000-what-scripture-tells-us-to-watch-source.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw000-what-scripture-tells-us-to-watch-source.pdf",
-    "errors": []
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw000-what-scripture-tells-us-to-watch-source.pdf"
   },
   {
     "converterVersion": "1",
@@ -469,25 +476,18 @@
     "errors": []
   },
   {
-    "id": "kjv-research-037",
-    "source": "research/sources/The_Hidden_Architecture_of_Scripture.docx",
-    "sha256": "73a19e64760b94de8fb06c54cfb5a38603b079bb78fd12215189e05b5c0c13ac",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "warnings": [],
-    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 1.0,
-    "tablesExpected": 134,
-    "tablesFound": 134,
-    "media": [],
-    "skipped": false,
+    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\the-hidden-architecture-of-scripture.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\the-hidden-architecture-of-scripture.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\the-hidden-architecture-of-scripture.pdf"
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\the-hidden-architecture-of-scripture.pdf",
+    "errors": []
   },
   {
     "converterVersion": "1",
@@ -504,25 +504,18 @@
     "errors": []
   },
   {
-    "id": "kjv-research-038",
-    "source": "research/sources/The_Hidden_Architecture_of_Scripture_Part_4_Prophetic_Sequence.docx",
-    "sha256": "1e6b6d8e21e12c2a3396173b6595b149a807ea5a289b8c2fa28bfaad9221d561",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "warnings": [],
-    "errors": [],
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
     "htmlRatio": 1.0,
-    "tablesExpected": 31,
-    "tablesFound": 31,
-    "media": [],
-    "skipped": false,
+    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\the-hidden-architecture-of-scripture-part-4-prophetic-sequence.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\the-hidden-architecture-of-scripture-part-4-prophetic-sequence.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\the-hidden-architecture-of-scripture-part-4-prophetic-sequence.pdf"
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\the-hidden-architecture-of-scripture-part-4-prophetic-sequence.pdf",
+    "errors": []
   },
   {
     "converterVersion": "1",
