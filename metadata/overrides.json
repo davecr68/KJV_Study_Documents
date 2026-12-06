@@ -8,7 +8,9 @@
       ],
       "categoryReview": false,
       "categoryBasis": "The document heading and filename are Breadcrumbs to Salvation.",
-      "alternateTitle": "The One: An Investigation into Jesus of Nazareth and the Direction of History"
+      "alternateTitle": "The One: An Investigation into Jesus of Nazareth and the Direction of History",
+      "youtubeURL": "https://www.youtube.com/watch?v=owFg_JMVg20",
+      "audioTitle": "One Jesus: The Proof, the Record, the Truth"
     },
     "Breadcrumbs_to_Salvation_Phone_v3-1.docx": {
       "categories": [
@@ -165,7 +167,9 @@
         "biblical-history"
       ],
       "categoryReview": false,
-      "categoryBasis": "The document title addresses kings, history, and the nations."
+      "categoryBasis": "The document title addresses kings, history, and the nations.",
+      "youtubeURL": "https://www.youtube.com/watch?v=R98iaF1Mt-M",
+      "audioTitle": "Inheriting the Fruit but Forgetting the Root | the Warning of History"
     },
     "Hearing_the_Father_Full_Bible_Study_Guide.docx": {
       "categories": [
@@ -231,7 +235,19 @@
       "categoryReview": false,
       "categoryBasis": "The document is Book I of a Psalms study guide.",
       "youtubeURL": "https://www.youtube.com/watch?v=AkoVx8UBa18",
-      "audioTitle": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41"
+      "audioTitle": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41",
+          "youtubeURL": "https://www.youtube.com/watch?v=AkoVx8UBa18"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ]
     },
     "Psalms_Book_2_Study_Guide.docx": {
       "categories": [
@@ -240,7 +256,19 @@
       "categoryReview": false,
       "categoryBasis": "The document is Book II of a Psalms study guide.",
       "youtubeURL": "https://www.youtube.com/watch?v=IMXC-FJzmCA",
-      "audioTitle": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72"
+      "audioTitle": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72",
+          "youtubeURL": "https://www.youtube.com/watch?v=IMXC-FJzmCA"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ]
     },
     "Psalms_Book_3_Study_Guide.docx": {
       "categories": [
@@ -249,7 +277,19 @@
       "categoryReview": false,
       "categoryBasis": "The document is Book III of a Psalms study guide.",
       "youtubeURL": "https://www.youtube.com/watch?v=hryB1arg8kQ",
-      "audioTitle": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89"
+      "audioTitle": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89",
+          "youtubeURL": "https://www.youtube.com/watch?v=hryB1arg8kQ"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ]
     },
     "Psalms_Book_4_Study_Guide.docx": {
       "categories": [
@@ -258,7 +298,19 @@
       "categoryReview": false,
       "categoryBasis": "The document is Book IV of a Psalms study guide.",
       "youtubeURL": "https://www.youtube.com/watch?v=_pJo6qZpyu0",
-      "audioTitle": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106"
+      "audioTitle": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106",
+          "youtubeURL": "https://www.youtube.com/watch?v=_pJo6qZpyu0"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ]
     },
     "Psalms_Book_5_Study_Guide.docx": {
       "categories": [
@@ -267,7 +319,19 @@
       "categoryReview": false,
       "categoryBasis": "The document is Book V of a Psalms study guide.",
       "youtubeURL": "https://www.youtube.com/watch?v=S4ghAbo9dhA",
-      "audioTitle": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150"
+      "audioTitle": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150",
+          "youtubeURL": "https://www.youtube.com/watch?v=S4ghAbo9dhA"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ]
     },
     "Rapture_Research_Complete.docx": {
       "categories": [
@@ -414,7 +478,9 @@
         "scripture-studies"
       ],
       "categoryReview": false,
-      "categoryBasis": "The document is a six-chapter study of Ephesians."
+      "categoryBasis": "The document is a six-chapter study of Ephesians.",
+      "youtubeURL": "https://www.youtube.com/watch?v=HaiSVao53i4",
+      "audioTitle": "Ephesians: From Grace to Glory | Complete 6-Chapter Bible Study + Word Study"
     },
     "Hebrews_and_Romans_One_Gospel_Two_Great_Arguments_Full_Study_Guide.docx": {
       "categories": [
@@ -431,7 +497,21 @@
       ],
       "categoryReview": false,
       "categoryBasis": "The document studies numerical and letter patterns in Scripture, including gematria and equidistant letter sequences.",
-      "alternateTitle": ""
+      "alternateTitle": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=4Ro9AOeiFrQ",
+      "audioTitle": "The Hidden Architecture of Scripture - Part 1",
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Hidden Architecture of Scripture - Part 1",
+          "youtubeURL": "https://www.youtube.com/watch?v=4Ro9AOeiFrQ"
+        },
+        {
+          "number": "2",
+          "title": "The Hidden Architecture of Scripture – Part 2 | Patterns, Numbers & the Divine Design",
+          "youtubeURL": "https://www.youtube.com/watch?v=KtVy849DsgI"
+        }
+      ]
     },
     "The_Hidden_Architecture_of_Scripture_Part_4_Prophetic_Sequence.docx": {
       "categories": [

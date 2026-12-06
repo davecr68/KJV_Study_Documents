@@ -146,9 +146,9 @@
       "pdfPath": "publications/pdf/breadcrumbs-to-salvation.pdf",
       "markdownPath": "publications/markdown/breadcrumbs-to-salvation.md",
       "readerPath": "documents/breadcrumbs-to-salvation/",
-      "youtubeURL": "",
-      "playlistURL": "",
-      "audioTitle": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=owFg_JMVg20",
+      "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
+      "audioTitle": "One Jesus: The Proof, the Record, the Truth",
       "audioDescription": "",
       "episodes": [],
       "episodeNumber": "",
@@ -1838,9 +1838,9 @@
       "pdfPath": "publications/pdf/ephesians-full-study-with-6-chapter-word-study.pdf",
       "markdownPath": "publications/markdown/ephesians-full-study-with-6-chapter-word-study.md",
       "readerPath": "documents/ephesians-full-study-with-6-chapter-word-study/",
-      "youtubeURL": "",
-      "playlistURL": "",
-      "audioTitle": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=HaiSVao53i4",
+      "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
+      "audioTitle": "Ephesians: From Grace to Glory | Complete 6-Chapter Bible Study + Word Study",
       "audioDescription": "",
       "episodes": [],
       "episodeNumber": "",
@@ -3522,9 +3522,9 @@
       "pdfPath": "publications/pdf/from-kings-to-nations-complete-study.pdf",
       "markdownPath": "publications/markdown/from-kings-to-nations-complete-study.md",
       "readerPath": "documents/from-kings-to-nations-complete-study/",
-      "youtubeURL": "",
-      "playlistURL": "",
-      "audioTitle": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=R98iaF1Mt-M",
+      "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
+      "audioTitle": "Inheriting the Fruit but Forgetting the Root | the Warning of History",
       "audioDescription": "",
       "episodes": [],
       "episodeNumber": "",
@@ -6184,10 +6184,10 @@
       "episodeNumber": "",
       "previousFilenames": [],
       "seriesTitle": "",
-      "dateAdded": "",
-      "dateUpdated": "",
-      "dateAddedBasis": "",
-      "dateUpdatedBasis": "",
+      "dateAdded": "2026-12-05",
+      "dateUpdated": "2026-12-05",
+      "dateAddedBasis": "git-first-commit",
+      "dateUpdatedBasis": "git-last-commit",
       "version": "",
       "status": "Published",
       "sha256": "0cb40aaaf453e35e6b7b8713704c818f1dd5745b025c75f1f69d2dd474bf0819",
@@ -7730,7 +7730,18 @@
       "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
       "audioTitle": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 1 — The Blessed Man, David, Suffering & the Coming King | Psalms 1–41",
+          "youtubeURL": "https://www.youtube.com/watch?v=AkoVx8UBa18"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ],
       "episodeNumber": "1",
       "previousFilenames": [],
       "seriesTitle": "Psalms Study Guides",
@@ -7944,7 +7955,18 @@
       "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
       "audioTitle": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 2 — Thirsting for God, the Royal Son & the Kingdom of the Nations | Psalms 42–72",
+          "youtubeURL": "https://www.youtube.com/watch?v=IMXC-FJzmCA"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ],
       "episodeNumber": "2",
       "previousFilenames": [],
       "seriesTitle": "Psalms Study Guides",
@@ -8139,7 +8161,18 @@
       "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
       "audioTitle": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 3 —The Sanctuary Explains the Mystery & the Covenant Appears to Fail | Psalms 73–89",
+          "youtubeURL": "https://www.youtube.com/watch?v=hryB1arg8kQ"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ],
       "episodeNumber": "3",
       "previousFilenames": [],
       "seriesTitle": "Psalms Study Guides",
@@ -8336,7 +8369,18 @@
       "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
       "audioTitle": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 4 — The LORD Reigns: From Moses to the Eternal King | Psalms 90–106",
+          "youtubeURL": "https://www.youtube.com/watch?v=_pJo6qZpyu0"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ],
       "episodeNumber": "4",
       "previousFilenames": [],
       "seriesTitle": "Psalms Study Guides",
@@ -8564,7 +8608,18 @@
       "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
       "audioTitle": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Psalms Book 5 — The Gathered Redeemed, the Eternal Priest-King | Psalms 107–150",
+          "youtubeURL": "https://www.youtube.com/watch?v=S4ghAbo9dhA"
+        },
+        {
+          "number": "2",
+          "title": "The Psalms — From the Blessed Man to the Great Hallelujah | Complete 5-Book Overview",
+          "youtubeURL": "https://www.youtube.com/watch?v=Yj_ough0h-o"
+        }
+      ],
       "episodeNumber": "5",
       "previousFilenames": [],
       "seriesTitle": "Psalms Study Guides",
@@ -10590,11 +10645,22 @@
       "pdfPath": "publications/pdf/the-hidden-architecture-of-scripture.pdf",
       "markdownPath": "publications/markdown/the-hidden-architecture-of-scripture.md",
       "readerPath": "documents/the-hidden-architecture-of-scripture/",
-      "youtubeURL": "",
-      "playlistURL": "",
-      "audioTitle": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=4Ro9AOeiFrQ",
+      "playlistURL": "https://www.youtube.com/playlist?list=PLTnrWG6sO2Hw",
+      "audioTitle": "The Hidden Architecture of Scripture - Part 1",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "The Hidden Architecture of Scripture - Part 1",
+          "youtubeURL": "https://www.youtube.com/watch?v=4Ro9AOeiFrQ"
+        },
+        {
+          "number": "2",
+          "title": "The Hidden Architecture of Scripture – Part 2 | Patterns, Numbers & the Divine Design",
+          "youtubeURL": "https://www.youtube.com/watch?v=KtVy849DsgI"
+        }
+      ],
       "episodeNumber": "",
       "previousFilenames": [],
       "seriesTitle": "",
