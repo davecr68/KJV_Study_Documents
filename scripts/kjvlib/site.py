@@ -542,9 +542,9 @@ def _reader(record: dict, fragment: str) -> str:
       <button type="button" id="font-up" aria-label="Increase text size">A+</button>
       <button type="button" id="print-doc">Print</button>
     </div>
+    {side}
     <article class="document">{decorated}</article>
   </div>
-  {side}
 </div>"""
     return _page(record["title"], 2, body, "", ["reader.js"])
 

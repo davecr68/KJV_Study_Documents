@@ -42,6 +42,10 @@
     root.setAttribute(panel.attr, open ? "open" : "closed");
     try { localStorage.setItem(panel.storage, open ? "open" : "closed"); } catch (error) {}
     syncButtons(name);
+    if (open && window.matchMedia("(max-width: 860px)").matches) {
+      var shown = document.getElementById(name === "toc" ? "doc-toc" : "doc-side");
+      if (shown && shown.scrollIntoView) shown.scrollIntoView({ block: "nearest" });
+    }
   }
 
   Object.keys(panels).forEach(function (name) {

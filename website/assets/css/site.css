@@ -214,7 +214,12 @@ html[data-side="closed"]:not([data-toc="closed"]) .reader-layout {
 html[data-toc="closed"][data-side="closed"] .reader-layout {
   grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem;
 }
-.reader-main, .document { min-width: 0; width: 100%; }
+.reader-main { display: contents; }
+.toc { grid-column: 1; grid-row: 1 / span 3; }
+.doc-title { grid-column: 2; grid-row: 1; }
+.reader-toolbar { grid-column: 2; grid-row: 2; }
+.document { grid-column: 2; grid-row: 3; min-width: 0; width: 100%; }
+.doc-side { grid-column: 3; grid-row: 1 / span 3; }
 .frame-tab { display: none; }
 html[data-toc="closed"] .toc,
 html[data-side="closed"] .doc-side { overflow: visible; max-height: none; }
@@ -302,6 +307,11 @@ html[data-side="closed"] .doc-side .frame-tab {
   html[data-toc="closed"][data-side="closed"] .reader-layout {
     display: block;
     width: min(100% - 1.25rem, 100%);
+  }
+  .reader-main { display: block; width: 100%; }
+  .toc, .doc-title, .reader-toolbar, .document, .doc-side {
+    grid-column: auto;
+    grid-row: auto;
   }
   .toc, .doc-side { position: static; max-height: none; margin-bottom: 1rem; }
   html[data-toc="closed"] .toc,

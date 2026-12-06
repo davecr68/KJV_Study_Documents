@@ -39,27 +39,55 @@ def find_pandoc() -> str | None:
 
 
 def find_soffice() -> str | None:
-    return find_tool(
-        "SOFFICE",
-        "soffice",
-        [
-            Path(r"C:\Program Files\LibreOffice\program\soffice.exe"),
-            Path(r"C:\Program Files (x86)\LibreOffice\program\soffice.exe"),
-        ],
-    )
+    """Prefer the Windows soffice.exe. soffice.com opens a console and waits for a key."""
+    windows = [
+        Path(r"C:\Program Files\LibreOffice\program\soffice.exe"),
+        Path(r"C:\Program Files (x86)\LibreOffice\program\soffice.exe"),
+    ]
+    if os.name == "nt":
+        override = os.environ.get("SOFFICE")
+        if override and Path(override).exists():
+            chosen = Path(override)
+            if chosen.suffix.lower() == ".com":
+                exe = chosen.with_suffix(".exe")
+                if exe.exists():
+                    return str(exe)
+            return str(chosen)
+        for candidate in windows:
+            if candidate.exists():
+                return str(candidate)
+    found = find_tool("SOFFICE", "soffice", windows)
+    if found and os.name == "nt" and found.lower().endswith(".com"):
+        exe = Path(found).with_suffix(".exe")
+        if exe.exists():
+            return str(exe)
+    return found
+
+
+def _libreoffice_version(executable: str) -> str:
+    """Read the installed version from disk. Launching soffice for --version waits for a key on Windows."""
+    program = Path(executable).parent
+    product = ""
+    build = ""
+    bootstrap = program / "bootstrap.ini"
+    version = program / "version.ini"
+    if bootstrap.exists():
+        for line in bootstrap.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("ProductKey="):
+                product = line.split("=", 1)[1].strip()
+    if version.exists():
+        for line in version.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith("buildid="):
+                build = line.split("=", 1)[1].strip()
+    return " ".join(part for part in (product, build) if part)
 
 
 def tool_version(executable: str) -> str:
+    name = Path(executable).name.lower()
+    if name in {"soffice", "soffice.exe", "soffice.com"}:
+        return _libreoffice_version(executable)
     try:
-        completed = subprocess.run(
-            [executable, "--version"],
-            check=False,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            timeout=60,
-        )
+        completed = _run([executable, "--version"], timeout=60)
     except (OSError, subprocess.TimeoutExpired):
         return ""
     line = (completed.stdout or completed.stderr or "").splitlines()
@@ -75,16 +103,42 @@ def html_letter_count(html: str) -> int:
 
 
 def _run(command: list[str], timeout: int) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
-        command,
-        cwd=ROOT,
-        check=False,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        timeout=timeout,
-    )
+    """Run a converter without a console window or a keypress prompt."""
+    kwargs: dict = {
+        "cwd": ROOT,
+        "check": False,
+        "capture_output": True,
+        "text": True,
+        "encoding": "utf-8",
+        "errors": "replace",
+        "timeout": timeout,
+        "stdin": subprocess.DEVNULL,
+    }
+    if os.name == "nt":
+        kwargs["creationflags"] = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+        startup = subprocess.STARTUPINFO()
+        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+        startup.wShowWindow = 0
+        kwargs["startupinfo"] = startup
+    return subprocess.run(command, **kwargs)
+
+
+def _soffice_command(soffice: str, profile: Path, outdir: Path, sources: list[Path]) -> list[str]:
+    return [
+        soffice,
+        f"-env:UserInstallation={profile.as_uri()}",
+        "--headless",
+        "--nologo",
+        "--nofirststartwizard",
+        "--norestore",
+        "--nolockcheck",
+        "--nodefault",
+        "--convert-to",
+        "pdf:writer_pdf_Export",
+        "--outdir",
+        str(outdir),
+        *[str(path) for path in sources],
+    ]
 
 
 def load_state() -> dict:
@@ -237,17 +291,7 @@ def convert_document(record: dict, pandoc: str | None, soffice: str | None, stat
     else:
         profile = Path(tempfile.gettempdir()) / "kjv-lo-profile"
         profile.mkdir(parents=True, exist_ok=True)
-        command = [
-            soffice,
-            f"-env:UserInstallation={profile.as_uri()}",
-            "--headless",
-            "--norestore",
-            "--convert-to",
-            "pdf:writer_pdf_Export",
-            "--outdir",
-            str(work),
-            str(source),
-        ]
+        command = _soffice_command(soffice, profile, work, [source])
         try:
             completed = _run(command, timeout=240)
         except subprocess.TimeoutExpired:
@@ -318,17 +362,12 @@ def convert_pdfs(records: list[dict], soffice: str | None, state: dict) -> dict[
             shutil.copy2(ROOT / record["sourceDocument"], work / f"{record['slug']}.docx")
         profile = Path(tempfile.gettempdir()) / "kjv-lo-profile"
         profile.mkdir(parents=True, exist_ok=True)
-        command = [
+        command = _soffice_command(
             soffice,
-            f"-env:UserInstallation={profile.as_uri()}",
-            "--headless",
-            "--norestore",
-            "--convert-to",
-            "pdf:writer_pdf_Export",
-            "--outdir",
-            str(work),
-            *[str(work / f"{record['slug']}.docx") for record in pending],
-        ]
+            profile,
+            work,
+            [work / f"{record['slug']}.docx" for record in pending],
+        )
         try:
             completed = _run(command, timeout=900)
         except subprocess.TimeoutExpired:
