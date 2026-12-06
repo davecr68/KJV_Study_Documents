@@ -176,7 +176,7 @@ def validate(records: list[dict], missing: list[dict]) -> dict:
                 checked += 1
                 continue
             message = f"Missing target {link} from {page.relative_to(SITE).as_posix()}"
-            if any(part in link for part in ("downloads/", "documents/", "assets/", "catalog/", "scripture/", "about/")):
+            if any(part in link for part in ("downloads/", "documents/", "assets/", "catalog/", "scripture/", "bible/", "about/")):
                 errors.append(message)
             else:
                 warnings.append(message)

@@ -123,13 +123,17 @@ def _categories() -> list[dict]:
     return data.get("categories", [])
 
 
+NAV = [
+    ("catalog/", "Library"),
+    ("scripture/", "Scripture"),
+    ("bible/", "Bible"),
+    ("about/", "About"),
+]
+
+
 def _page(title: str, depth: int, body: str, active: str, scripts: list[str] | None = None) -> str:
     root = prefix(depth)
-    nav = [
-        ("catalog/", "Library"),
-        ("scripture/", "Scripture"),
-        ("about/", "About"),
-    ]
+    nav = NAV
     links = []
     for path, label in nav:
         current = ' aria-current="page"' if active == path else ""
@@ -633,6 +637,37 @@ def _place_reader_media(fragment: str, slug: str, page_dir: Path) -> str:
     return re.sub(r'\b(src|href)="([^"]+)"', replace, fragment)
 
 
+def _install_bible() -> None:
+    """Publish the self-contained KJV lexical search and keep the library menu on it."""
+    source = WEBSITE / "kjv" / "kjv_full_lexical_search_offline.html"
+    text = source.read_text(encoding="utf-8")
+    links = []
+    for path, label in NAV:
+        current = ' aria-current="page"' if path == "bible/" else ""
+        links.append(f'<a href="../{path}"{current}>{label}</a>')
+    bar = (
+        '<div class="library-bar"><a class="library-brand" href="../">KJV Bible Research Library</a>'
+        f'<nav aria-label="Primary">{"".join(links)}</nav></div>'
+    )
+    css = """
+.library-bar{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:0 0 .45rem;border-bottom:1px solid var(--line)}
+.library-brand{font-weight:700;color:var(--text);text-decoration:none}
+.library-bar nav{display:flex;flex-wrap:wrap;gap:.85rem}
+.library-bar a{color:var(--text);text-decoration:none;font-weight:650}
+.library-bar a[aria-current="page"]{text-decoration:underline;text-underline-offset:.22rem}
+.topbar{flex-wrap:wrap}
+@media(min-width:901px){.sidebar{top:7.5rem;height:calc(100vh - 7.5rem)}}
+@media(max-width:560px){.library-brand{flex-basis:100%}}
+"""
+    if "</style>" not in text or '<header class="topbar">' not in text:
+        raise RuntimeError("The lexical search page no longer has the expected header.")
+    text = text.replace("</style>", css + "\n</style>", 1)
+    text = text.replace('<header class="topbar">', '<header class="topbar">' + bar, 1)
+    dest = SITE / "bible"
+    dest.mkdir(parents=True)
+    (dest / "index.html").write_text(text, encoding="utf-8")
+
+
 def build_site(records: list[dict], ambiguous: list[dict]) -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -652,6 +687,7 @@ def build_site(records: list[dict], ambiguous: list[dict]) -> None:
     about_dir = SITE / "about"
     about_dir.mkdir()
     (about_dir / "index.html").write_text(_about(), encoding="utf-8")
+    _install_bible()
     for record in records:
         if not record.get("formats", {}).get("html"):
             continue
