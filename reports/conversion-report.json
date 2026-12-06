@@ -22,20 +22,6 @@
     "pdfOk": true,
     "htmlRatio": 1.0,
     "skipped": true,
-    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\breadcrumbs-to-salvation-phone-v3-1.html",
-    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\breadcrumbs-to-salvation-phone-v3-1.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\breadcrumbs-to-salvation-phone-v3-1.pdf",
-    "errors": []
-  },
-  {
-    "converterVersion": "1",
-    "pandocVersion": "pandoc 3.14",
-    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "htmlOk": true,
-    "markdownOk": true,
-    "pdfOk": true,
-    "htmlRatio": 1.0,
-    "skipped": true,
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.md",
     "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\daniel-faithful-in-babylon-waiting-for-the-kingdom-full-study-guide.pdf",
@@ -326,20 +312,6 @@
     "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\prophetic-timeline-parallel-witnesses-study.html",
     "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\prophetic-timeline-parallel-witnesses-study.md",
     "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\prophetic-timeline-parallel-witnesses-study.pdf",
-    "errors": []
-  },
-  {
-    "converterVersion": "1",
-    "pandocVersion": "pandoc 3.14",
-    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
-    "htmlOk": true,
-    "markdownOk": true,
-    "pdfOk": true,
-    "htmlRatio": 1.0,
-    "skipped": true,
-    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\prophetic-timeline-study-updated2.html",
-    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\prophetic-timeline-study-updated2.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\prophetic-timeline-study-updated2.pdf",
     "errors": []
   },
   {

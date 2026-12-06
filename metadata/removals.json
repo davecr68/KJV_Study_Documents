@@ -1,4 +1,7 @@
 {
   "notes": "Listing an id here is the deliberate archive step. The build will not delete an original document. A missing source that is not listed here fails validation.",
-  "archivedIds": []
+  "archivedIds": [
+    "kjv-research-002",
+    "kjv-research-030"
+  ]
 }
