@@ -26,6 +26,44 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+def normalize_text(value: str) -> str:
+    """Compare study text without quote marks, dashes, or repeated spaces."""
+    value = (
+        value.replace("\u2019", "'")
+        .replace("\u2018", "'")
+        .replace("\u201c", '"')
+        .replace("\u201d", '"')
+        .replace("\u2013", "-")
+        .replace("\u2014", "-")
+        .replace("\u00a0", " ")
+    )
+    return re.sub(r"\s+", " ", value).strip().casefold()
+
+
+def read_body(path: Path) -> dict:
+    """Read the study text used to recognize the same paper under another title."""
+    with zipfile.ZipFile(path) as zf:
+        xml = zf.read("word/document.xml")
+        core = _core_properties(zf)
+        document = ET.fromstring(xml)
+    paragraphs: list[dict[str, str]] = []
+    for paragraph in document.iter(W + "p"):
+        text = _para_text(paragraph)
+        if not text:
+            continue
+        paragraphs.append({"style": _style(paragraph), "text": text, "norm": normalize_text(text)})
+    return {
+        "path": path,
+        "name": path.name,
+        "documentSha": hashlib.sha256(xml).hexdigest(),
+        "paragraphs": paragraphs,
+        "norms": [item["norm"] for item in paragraphs],
+        "coreTitle": core.get("title", ""),
+        "opening": [item["text"][:160] for item in paragraphs[:3]],
+        "plain": "\n".join(item["text"] for item in paragraphs),
+    }
+
+
 def _local(tag: str) -> str:
     return tag.rsplit("}", 1)[-1]
 

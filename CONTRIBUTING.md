@@ -4,11 +4,12 @@ The Word document is the research. Add it, commit it with the updated catalog, a
 
 ## Add a paper
 
-1. Put the `.docx` file in `research/sources/`. Keep the filename stable. Do not rename an existing paper unless you intend to preserve its id through the file hash.
-2. If the category is not obvious from the title, add an entry in `metadata/overrides.json` with `categories`, `categoryReview`, and a short `categoryBasis` taken from the document. Leave the category blank rather than guessing.
-3. Audiocast fields are optional. Set `youtubeURL` or `playlistURL` only when the recording exists. Do not invent a URL.
-4. Run `python scripts/build_library.py`.
-5. Commit the Word file and the updated files in `metadata/` and `README.md`.
+1. Run `python scripts/dedupe_docx.py FOLDER` before adding files from a backup folder. The check compares the study text. A copy with a different filename, Word title property, or title line is the same paper and stays out. Files that are not biblical studies stay out, including notes and exports such as Zapier files.
+2. Put the `.docx` file in `research/sources/`. Keep the filename stable. The document id follows the paper already in the library when the file hash matches. A second file of the same study is rejected by the build.
+3. If the category is not obvious from the title, add an entry in `metadata/overrides.json` with `categories`, `categoryReview`, and a short `categoryBasis` taken from the document. Leave the category blank rather than guessing.
+4. Audiocast fields are optional. Set `youtubeURL` or `playlistURL` only when the recording exists. Do not invent a URL.
+5. Run `python scripts/build_library.py`.
+6. Commit the Word file and the updated files in `metadata/` and `README.md`.
 
 The build assigns the next `kjv-research-NNN` id, keeps that id in `metadata/library.json`, and reuses it when the file hash matches. Generated PDF, Markdown, and HTML are not committed. GitHub Actions builds them and deploys the site.
 

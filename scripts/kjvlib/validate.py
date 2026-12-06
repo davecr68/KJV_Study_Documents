@@ -12,6 +12,7 @@ import zipfile
 from html.parser import HTMLParser
 from pathlib import Path
 
+from kjvlib.dedupe import duplicate_messages
 from kjvlib.paths import LIBRARY_JSON, PUBLICATIONS, REPORTS, ROOT, SITE
 
 
@@ -88,6 +89,7 @@ def validate(records: list[dict], missing: list[dict]) -> dict:
     slugs = [record["slug"] for record in records]
     if len(slugs) != len(set(slugs)):
         errors.append("Document slugs are not unique.")
+    errors.extend(duplicate_messages(sources))
     library = json.loads(LIBRARY_JSON.read_text(encoding="utf-8"))
     if [item["id"] for item in library.get("documents", [])] != ids:
         errors.append("metadata/library.json does not match the records just built.")
