@@ -650,21 +650,50 @@ def _install_bible() -> None:
         f'<nav aria-label="Primary">{"".join(links)}</nav></div>'
     )
     css = """
-.library-bar{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:0 0 .45rem;border-bottom:1px solid var(--line)}
-.library-brand{font-weight:700;color:var(--text);text-decoration:none}
-.library-bar nav{display:flex;flex-wrap:wrap;gap:.85rem}
+.library-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .7rem;min-width:0}
+.library-brand{font-weight:700;color:var(--text);text-decoration:none;white-space:nowrap}
+.library-bar nav{display:flex;flex-wrap:wrap;gap:.7rem}
 .library-bar a{color:var(--text);text-decoration:none;font-weight:650}
 .library-bar a[aria-current="page"]{text-decoration:underline;text-underline-offset:.22rem}
-.topbar{flex-wrap:wrap}
-@media(min-width:901px){.sidebar{top:7.5rem;height:calc(100vh - 7.5rem)}}
-@media(max-width:560px){.library-brand{flex-basis:100%}}
+@media(min-width:901px){
+  .topbar{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .6rem;padding:.28rem .7rem}
+  .library-bar{flex:1 1 auto;width:auto;padding:0;border:0}
+  .topbar>.brand{display:none}
+  .topbar>.toolbar{margin-left:auto;flex:0 1 auto;flex-wrap:nowrap;gap:.28rem}
+  .topbar>.toolbar>.btn{flex-direction:row;align-items:center;gap:.28rem;padding:.22rem .5rem;min-height:0;height:auto;font-size:.86rem;white-space:nowrap}
+  .toolbar .toolbar-icon{display:inline;font-size:.95rem;margin:0}
+  .sidebar{top:2.7rem;height:calc(100vh - 2.7rem)}
+  .reader-toolbar{display:grid!important;grid-template-columns:auto auto auto minmax(7rem,1fr) minmax(8.5rem,13rem) minmax(4.5rem,6.5rem)!important;grid-template-areas:"close read strong title book chapter" "extras extras extras extras extras extras"!important;gap:.3rem .4rem!important;padding:.35rem .6rem!important;align-items:center!important}
+  .reader-header-nav{display:contents}
+  .reader-header-field{grid-area:book;min-width:0}
+  .reader-header-field.chapter{grid-area:chapter}
+  .reader-header-field label{display:none}
+  .reader-header-field select{padding:.28rem .4rem}
+  .reader-toolbar-extras{display:flex!important;flex-wrap:wrap;align-items:center;gap:.3rem .4rem;grid-area:extras;grid-column:1/-1!important}
+  .reader-destinations,.reader-settings,.reader-audio-settings{display:flex;flex-wrap:wrap;align-items:center;gap:.28rem}
+  .reader-audio-settings{flex:1 1 100%}
+  .reader-audio-settings .field{min-width:0}
+  .reader-audio-settings label{margin:0 .2rem 0 0;font-size:.72rem}
+  .reader-progress{font-size:.78rem;white-space:nowrap}
+}
+@media(min-width:901px) and (max-width:1180px){
+  .library-bar{flex:1 0 100%}
+  .topbar>.toolbar{margin-left:0}
+  .sidebar{top:4.7rem;height:calc(100vh - 4.7rem)}
+}
+@media(max-width:900px){
+  .topbar>.library-bar{grid-column:1/-1;flex:1 0 100%;width:100%;padding:.1rem .15rem .15rem;border:0}
+  .library-brand{display:none}
+  .library-bar nav{gap:.65rem}
+  .library-bar a{font-size:.9rem}
+}
 """
     if "</style>" not in text or '<header class="topbar">' not in text:
         raise RuntimeError("The lexical search page no longer has the expected header.")
     text = text.replace("</style>", css + "\n</style>", 1)
     text = text.replace('<header class="topbar">', '<header class="topbar">' + bar, 1)
     dest = SITE / "bible"
-    dest.mkdir(parents=True)
+    dest.mkdir(parents=True, exist_ok=True)
     (dest / "index.html").write_text(text, encoding="utf-8")
 
 
