@@ -1,7 +1,8 @@
 {
-  "notes": "Listing an id here is the deliberate archive step. The build will not delete an original document. A missing source that is not listed here fails validation.",
+  "notes": "Listing an id here is the deliberate archive step. The build will not delete an original document. A missing source that is not listed here fails validation. kjv-research-039 was the extra PW-000 master core. The Prophecy Watch series is PW000_What_Scripture_Tells_Us_to_Watch_Source.docx, PW001_2026-12-02_Baseline_Source.docx, and PW002_2026-12-06_Weekly_Source.docx.",
   "archivedIds": [
     "kjv-research-002",
-    "kjv-research-030"
+    "kjv-research-030",
+    "kjv-research-039"
   ]
 }

@@ -202,11 +202,11 @@ The public library is [https://davecr68.github.io/KJV_Study_Documents/](https://
 | Look and Live | scripture-studies, teachings-of-jesus | [Look_and_Live_The_Thief_and_the_Cross.docx](research/sources/Look_and_Live_The_Thief_and_the_Cross.docx) |
 | Prayers of Scripture — Part 1: Prayer in the Torah | scripture-studies | [Prayers_of_Scripture_Part_1_Torah.docx](research/sources/Prayers_of_Scripture_Part_1_Torah.docx) |
 | Prayers of Scripture — Part 2: Prayer in Israel’s History | scripture-studies, biblical-history | [Prayers_of_Scripture_Part_2_Israels_History.docx](research/sources/Prayers_of_Scripture_Part_2_Israels_History.docx) |
-| Prophecy Watch | prophecy | [KJV_Prophecy_Watch_Core_v2.0_PW000.docx](research/sources/KJV_Prophecy_Watch_Core_v2.0_PW000.docx) |
 | Solomon | scripture-studies | [The_King_and_the_Heart_Solomon_Study.docx](research/sources/The_King_and_the_Heart_Solomon_Study.docx) |
 | Still & Stillness | word-studies, thematic-studies | [KJ_Bible_Research_Stillness_Complete_Parts_I-VIII.docx](research/sources/KJ_Bible_Research_Stillness_Complete_Parts_I-VIII.docx) |
 | The 153 Fish | scripture-studies | [The_153_Fish_Completed_Study_Guide.docx](research/sources/The_153_Fish_Completed_Study_Guide.docx) |
 | The 222 Thread — Light, the Son, the House, and the Healing of the Nations | word-studies | [The_222_Thread_Biblical_Study.docx](research/sources/The_222_Thread_Biblical_Study.docx) |
+| The Convergence of Global Events — Baseline Edition, December 2, 2026 | prophecy | [PW001_2026-12-02_Baseline_Source.docx](research/sources/PW001_2026-12-02_Baseline_Source.docx) |
 | The Hidden Architecture of Scripture | thematic-studies | [The_Hidden_Architecture_of_Scripture.docx](research/sources/The_Hidden_Architecture_of_Scripture.docx) |
 | The Hidden Architecture of Scripture • Part 3 | prophecy | [The_Hidden_Architecture_of_Scripture_Part_3_Prophetic_Time.docx](research/sources/The_Hidden_Architecture_of_Scripture_Part_3_Prophetic_Time.docx) |
 | The Hidden Architecture of Scripture • Part 4 | prophecy | [The_Hidden_Architecture_of_Scripture_Part_4_Prophetic_Sequence.docx](research/sources/The_Hidden_Architecture_of_Scripture_Part_4_Prophetic_Sequence.docx) |

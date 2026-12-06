@@ -2,7 +2,7 @@
 
 - Documents: 39
 - Published readers: 39
-- Internal links resolved: 5940
+- Internal links resolved: 5760
 - Errors: 0
 - Warnings: 0
 
