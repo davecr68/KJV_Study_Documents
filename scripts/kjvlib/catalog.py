@@ -218,7 +218,7 @@ def build_records() -> tuple[list[dict], list[dict]]:
             "version": extracted["version"],
             "status": "Pending",
             "sha256": extracted["sha256"],
-            "alternateTitle": (override.get("alternateTitle") or extracted["alternateTitle"] or ""),
+            "alternateTitle": override["alternateTitle"] if "alternateTitle" in override else (extracted["alternateTitle"] or ""),
             "titleReview": extracted["titleReview"],
             "categoryReview": bool(override.get("categoryReview")),
             "categoryBasis": override.get("categoryBasis", ""),
