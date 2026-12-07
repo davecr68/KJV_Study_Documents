@@ -408,7 +408,7 @@
   {
     "id": "kjv-research-042",
     "source": "research/sources/PW001_2026-12-02_Baseline_Source.docx",
-    "sha256": "c1e2fbc5404a47d7f974daff6a5d3f76d34c457178c94a55ce619a4be68215d8",
+    "sha256": "d00eb13a34040fc9c82047981ff092960c3819667a3433d2c9872152e8a38c83",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
@@ -429,7 +429,7 @@
   {
     "id": "kjv-research-041",
     "source": "research/sources/PW002_2026-12-06_Weekly_Source.docx",
-    "sha256": "8affe43a69aa061fcf00b0f7965fa9921a70d8d881ca6e3f97811a88d0872613",
+    "sha256": "a89c09b95df3e56d16c4ff60f29c8fc136a25b74340bde3e44a03a7adac17b65",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",

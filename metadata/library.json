@@ -8519,7 +8519,7 @@
       "categories": [
         "prophecy"
       ],
-      "description": "",
+      "description": "PW-001 | Baseline edition | December 2, 2026",
       "scriptureReferences": [
         "Matthew 24:6",
         "1 Thessalonians 5:21",
@@ -8670,13 +8670,13 @@
       "episodeNumber": "",
       "previousFilenames": [],
       "seriesTitle": "",
-      "dateAdded": "",
-      "dateUpdated": "",
-      "dateAddedBasis": "",
-      "dateUpdatedBasis": "",
+      "dateAdded": "2026-12-06",
+      "dateUpdated": "2026-12-06",
+      "dateAddedBasis": "git-first-commit",
+      "dateUpdatedBasis": "git-last-commit",
       "version": "",
       "status": "Published",
-      "sha256": "c1e2fbc5404a47d7f974daff6a5d3f76d34c457178c94a55ce619a4be68215d8",
+      "sha256": "d00eb13a34040fc9c82047981ff092960c3819667a3433d2c9872152e8a38c83",
       "alternateTitle": "",
       "titleReview": false,
       "categoryReview": false,
@@ -8691,7 +8691,7 @@
       "sourceModified": "",
       "sourceCreated": "",
       "creator": "",
-      "bytes": 49610,
+      "bytes": 49629,
       "textChars": 19499,
       "tables": 1,
       "hyperlinks": 25,
@@ -8727,7 +8727,7 @@
       "categories": [
         "prophecy"
       ],
-      "description": "",
+      "description": "PW-002 | Weekly edition | December 6, 2026",
       "scriptureReferences": [
         "Matthew 24:6",
         "Matthew 24:6–7",
@@ -8883,7 +8883,7 @@
       "dateUpdatedBasis": "git-last-commit",
       "version": "",
       "status": "Published",
-      "sha256": "8affe43a69aa061fcf00b0f7965fa9921a70d8d881ca6e3f97811a88d0872613",
+      "sha256": "a89c09b95df3e56d16c4ff60f29c8fc136a25b74340bde3e44a03a7adac17b65",
       "alternateTitle": "",
       "titleReview": false,
       "categoryReview": false,
@@ -8897,7 +8897,7 @@
       "sourceModified": "",
       "sourceCreated": "",
       "creator": "",
-      "bytes": 49071,
+      "bytes": 49089,
       "textChars": 21008,
       "tables": 1,
       "hyperlinks": 0,
