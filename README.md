@@ -183,7 +183,7 @@ The public library is [https://davecr68.github.io/KJV_Study_Documents/](https://
 | Book IV — Psalms 90–106 | scripture-studies | [Psalms_Book_4_Study_Guide.docx](research/sources/Psalms_Book_4_Study_Guide.docx) |
 | Book V — Psalms 107–150 | scripture-studies | [Psalms_Book_5_Study_Guide.docx](research/sources/Psalms_Book_5_Study_Guide.docx) |
 | Breadcrumbs to Salvation | thematic-studies, biblical-history | [Breadcrumbs_to_Salvation.docx](research/sources/Breadcrumbs_to_Salvation.docx) |
-| Conflict, Diplomacy and Global Developments | prophecy | [PW-003_2026-12-13_Research.docx](research/sources/PW-003_2026-12-13_Research.docx) |
+| Conflict, Diplomacy and Global Developments | prophecy | [PW-003_2026-12-13_Research_v3.0.docx](research/sources/PW-003_2026-12-13_Research_v3.0.docx) |
 | Daniel | scripture-studies | [Daniel_Faithful_in_Babylon_Waiting_for_the_Kingdom_Full_Study_Guide.docx](research/sources/Daniel_Faithful_in_Babylon_Waiting_for_the_Kingdom_Full_Study_Guide.docx) |
 | Desire & Lust | thematic-studies | [Desire_and_Lust_The_Battle_for_the_Heart_Final_Study.docx](research/sources/Desire_and_Lust_The_Battle_for_the_Heart_Final_Study.docx) |
 | Discernment | thematic-studies | [Discernment_Complete_Study.docx](research/sources/Discernment_Complete_Study.docx) |

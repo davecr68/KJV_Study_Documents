@@ -385,9 +385,9 @@
     "errors": []
   },
   {
-    "id": "kjv-research-045",
-    "source": "research/sources/PW-003_2026-12-13_Research.docx",
-    "sha256": "70fe62ae531a5a159c5c21ca95ee4c73e15211872cd42ca6d96fe29d90214e7e",
+    "id": "kjv-research-046",
+    "source": "research/sources/PW-003_2026-12-13_Research_v3.0.docx",
+    "sha256": "c8dadcee8670634b670d88d38211304675e88e25ab68e50617c15391fe88c4b4",
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
@@ -396,14 +396,14 @@
     "htmlOk": true,
     "markdownOk": true,
     "pdfOk": true,
-    "htmlRatio": 0.997,
-    "tablesExpected": 1,
-    "tablesFound": 1,
+    "htmlRatio": 0.998,
+    "tablesExpected": 0,
+    "tablesFound": 0,
     "media": [],
     "skipped": false,
-    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\pw-003-2026-12-13-research.html",
-    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\pw-003-2026-12-13-research.md",
-    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw-003-2026-12-13-research.pdf"
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\pw-003-2026-12-13-research-v3-0.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\pw-003-2026-12-13-research-v3-0.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw-003-2026-12-13-research-v3-0.pdf"
   },
   {
     "id": "kjv-research-031",
