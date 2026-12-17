@@ -630,6 +630,27 @@
     "errors": []
   },
   {
+    "id": "kjv-research-050",
+    "source": "research/sources/The_Names_of_Scripture_Complete_112_Chapter_Master.docx",
+    "sha256": "d8de99478a5f3319ef0edadc04e5dd5ce0ced95f67e80b4328a6372931e3501a",
+    "converterVersion": "1",
+    "pandocVersion": "pandoc 3.14",
+    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
+    "htmlOk": true,
+    "markdownOk": true,
+    "pdfOk": true,
+    "htmlRatio": 1.0,
+    "tablesExpected": 436,
+    "tablesFound": 436,
+    "media": [],
+    "skipped": false,
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\the-names-of-scripture-complete-112-chapter-master.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\the-names-of-scripture-complete-112-chapter-master.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\the-names-of-scripture-complete-112-chapter-master.pdf"
+  },
+  {
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
