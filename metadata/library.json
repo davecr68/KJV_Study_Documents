@@ -9753,25 +9753,6 @@
       "keywords": [],
       "relatedDocuments": [
         {
-          "id": "kjv-research-029",
-          "title": "A Prophetic Timeline Study",
-          "kind": "suggested",
-          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Daniel, Joel, John, Luke, Mark, Matthew, Revelation. This is a shared-reference suggestion, not a theological conclusion.",
-          "order": null,
-          "books": [
-            "1 John",
-            "1 Thessalonians",
-            "2 Thessalonians",
-            "Daniel",
-            "Joel",
-            "John",
-            "Luke",
-            "Mark",
-            "Matthew",
-            "Revelation"
-          ]
-        },
-        {
           "id": "kjv-research-007",
           "title": "Ezekiel 101",
           "kind": "suggested",
@@ -9814,6 +9795,27 @@
         {
           "id": "kjv-research-042",
           "title": "The Convergence of Global Events — Baseline Edition, December 2, 2026",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-051",
+          "title": "War, Peace & Watchfulness",
           "kind": "suggested",
           "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
           "order": null,
@@ -9938,21 +9940,6 @@
       "keywords": [],
       "relatedDocuments": [
         {
-          "id": "kjv-research-029",
-          "title": "A Prophetic Timeline Study",
-          "kind": "suggested",
-          "basis": "These documents both cite passages in 1 Thessalonians, Daniel, Luke, Mark, Matthew, Revelation. This is a shared-reference suggestion, not a theological conclusion.",
-          "order": null,
-          "books": [
-            "1 Thessalonians",
-            "Daniel",
-            "Luke",
-            "Mark",
-            "Matthew",
-            "Revelation"
-          ]
-        },
-        {
           "id": "kjv-research-046",
           "title": "Conflict, Diplomacy and Global Developments",
           "kind": "suggested",
@@ -9987,6 +9974,22 @@
         {
           "id": "kjv-research-021",
           "title": "The Rapture — Biblical and Historical Research",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 Thessalonians, Acts, Daniel, Luke, Mark, Matthew, Revelation. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation"
+          ]
+        },
+        {
+          "id": "kjv-research-051",
+          "title": "War, Peace & Watchfulness",
           "kind": "suggested",
           "basis": "These documents both cite passages in 1 Thessalonians, Acts, Daniel, Luke, Mark, Matthew, Revelation. This is a shared-reference suggestion, not a theological conclusion.",
           "order": null,
@@ -10076,6 +10079,218 @@
       "conversionWarnings": [],
       "conversionErrors": [],
       "htmlRatio": 0.996
+    },
+    {
+      "id": "kjv-research-051",
+      "slug": "pw-004-2026-12-20-research",
+      "title": "War, Peace & Watchfulness",
+      "subtitle": "KJV Prophecy Watch PW-004",
+      "category": "Prophecy",
+      "categories": [
+        "prophecy"
+      ],
+      "description": "Weekly research; December 13–19, 2026",
+      "scriptureReferences": [
+        "Matthew 24:6",
+        "Matthew 24:4–14",
+        "Mark 13:5–13",
+        "Luke 21:8–19",
+        "Matthew 24:36",
+        "Acts 1:7",
+        "Matthew 24:6–7",
+        "Luke 21:9–10",
+        "Daniel 9:27",
+        "1 Thessalonians 5:3",
+        "Zechariah 12:2–3",
+        "Luke 21:20–24",
+        "Matthew 24:15",
+        "Matthew 24:7",
+        "Revelation 6:5–6",
+        "Luke 21:11",
+        "Luke 21:25",
+        "Matthew 24:29",
+        "Joel 2:31",
+        "Matthew 24",
+        "Matthew 24:9",
+        "John 16:2",
+        "Revelation 13:7",
+        "Acts 4:18–20",
+        "Matthew 24:4–5,24",
+        "2 Thessalonians 2:9–11",
+        "Revelation 13:12–17",
+        "Daniel 7:23–25",
+        "Revelation 17:12–13",
+        "2 Thessalonians 2:3",
+        "1 John 4:1–3",
+        "Matthew 24:14",
+        "Revelation 14:6",
+        "1 Thessalonians 5:21"
+      ],
+      "keywords": [],
+      "relatedDocuments": [
+        {
+          "id": "kjv-research-046",
+          "title": "Conflict, Diplomacy and Global Developments",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-007",
+          "title": "Ezekiel 101",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-041",
+          "title": "KJV Prophecy Watch — Signs of the Times Research Series / Weekly Edition 002 / December 6, 2026",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-042",
+          "title": "The Convergence of Global Events — Baseline Edition, December 2, 2026",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-031",
+          "title": "What Scripture Tells Us to Watch",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Mark, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Mark",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        }
+      ],
+      "sourceDocument": "research/sources/PW-004_2026-12-20_Research.docx",
+      "legacyPath": "PW-004_2026-12-20_Research.docx",
+      "pdfPath": "publications/pdf/pw-004-2026-12-20-research.pdf",
+      "markdownPath": "publications/markdown/pw-004-2026-12-20-research.md",
+      "readerPath": "documents/pw-004-2026-12-20-research/",
+      "youtubeURL": "https://www.youtube.com/watch?v=tHhMcfDnaOQ",
+      "playlistURL": "https://www.youtube.com/playlist?list=PLJ8WU-qNUC3s",
+      "audioTitle": "KJV Prophecy Watch PW-004 | War, Peace & Watchfulness | December 20, 2026",
+      "audioDescription": "",
+      "episodes": [],
+      "episodeNumber": "",
+      "previousFilenames": [],
+      "seriesTitle": "",
+      "dateAdded": "",
+      "dateUpdated": "",
+      "dateAddedBasis": "",
+      "dateUpdatedBasis": "",
+      "version": "",
+      "status": "Published",
+      "sha256": "8912b220aeaf77fa5752d0740bd8bf05832bd09455833525239a5c908cb43be3",
+      "alternateTitle": "",
+      "titleReview": false,
+      "categoryReview": false,
+      "categoryBasis": "The document is Prophecy Watch weekly edition 004, December 20, 2026.",
+      "series": null,
+      "featured": false,
+      "reviewNotes": [
+        "The document is Prophecy Watch weekly edition 004, December 20, 2026."
+      ],
+      "needsReview": false,
+      "sourceModified": "",
+      "sourceCreated": "",
+      "creator": "KJV Prophecy Watch",
+      "bytes": 61269,
+      "textChars": 45115,
+      "tables": 4,
+      "hyperlinks": 0,
+      "footnotes": 0,
+      "endnotes": 0,
+      "drawings": 0,
+      "media": [],
+      "headingStyles": 109,
+      "opening": [
+        "KJV PROPHECY WATCH / WEEKLY RESEARCH SERIES",
+        "War, Peace & Watchfulness",
+        "PW-004 | December 20, 2026 | Research source v1.0",
+        "Coverage: December 13–19, 2026 inclusive. Publication and source retrieval: December 20, Eastern time. This is a selective review rather than an exhaustive worldwide census."
+      ],
+      "expectPdf": false,
+      "expectHtml": true,
+      "formats": {
+        "html": true,
+        "pdf": true,
+        "markdown": true,
+        "docx": true
+      },
+      "conversionWarnings": [],
+      "conversionErrors": [],
+      "htmlRatio": 1.0
     },
     {
       "id": "kjv-research-031",
@@ -10762,24 +10977,6 @@
       "keywords": [],
       "relatedDocuments": [
         {
-          "id": "kjv-research-029",
-          "title": "A Prophetic Timeline Study",
-          "kind": "suggested",
-          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Daniel, Joel, John, Luke, Matthew, Revelation. This is a shared-reference suggestion, not a theological conclusion.",
-          "order": null,
-          "books": [
-            "1 John",
-            "1 Thessalonians",
-            "2 Thessalonians",
-            "Daniel",
-            "Joel",
-            "John",
-            "Luke",
-            "Matthew",
-            "Revelation"
-          ]
-        },
-        {
           "id": "kjv-research-046",
           "title": "Conflict, Diplomacy and Global Developments",
           "kind": "suggested",
@@ -10821,6 +11018,26 @@
         {
           "id": "kjv-research-042",
           "title": "The Convergence of Global Events — Baseline Edition, December 2, 2026",
+          "kind": "suggested",
+          "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
+          "order": null,
+          "books": [
+            "1 John",
+            "1 Thessalonians",
+            "2 Thessalonians",
+            "Acts",
+            "Daniel",
+            "Joel",
+            "John",
+            "Luke",
+            "Matthew",
+            "Revelation",
+            "Zechariah"
+          ]
+        },
+        {
+          "id": "kjv-research-051",
+          "title": "War, Peace & Watchfulness",
           "kind": "suggested",
           "basis": "These documents both cite passages in 1 John, 1 Thessalonians, 2 Thessalonians, Acts, Daniel, Joel, John, Luke, Matthew, Revelation, Zechariah. This is a shared-reference suggestion, not a theological conclusion.",
           "order": null,
@@ -16641,10 +16858,10 @@
       "episodeNumber": "",
       "previousFilenames": [],
       "seriesTitle": "",
-      "dateAdded": "",
-      "dateUpdated": "",
-      "dateAddedBasis": "",
-      "dateUpdatedBasis": "",
+      "dateAdded": "2026-12-17",
+      "dateUpdated": "2026-12-17",
+      "dateAddedBasis": "git-first-commit",
+      "dateUpdatedBasis": "git-last-commit",
       "version": "",
       "status": "Published",
       "sha256": "d8de99478a5f3319ef0edadc04e5dd5ce0ced95f67e80b4328a6372931e3501a",

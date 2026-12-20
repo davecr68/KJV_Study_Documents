@@ -448,6 +448,27 @@
     "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw-003a-2026-12-14-research.pdf"
   },
   {
+    "id": "kjv-research-051",
+    "source": "research/sources/PW-004_2026-12-20_Research.docx",
+    "sha256": "8912b220aeaf77fa5752d0740bd8bf05832bd09455833525239a5c908cb43be3",
+    "converterVersion": "1",
+    "pandocVersion": "pandoc 3.14",
+    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
+    "htmlOk": true,
+    "markdownOk": true,
+    "pdfOk": true,
+    "htmlRatio": 1.0,
+    "tablesExpected": 4,
+    "tablesFound": 4,
+    "media": [],
+    "skipped": false,
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\pw-004-2026-12-20-research.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\pw-004-2026-12-20-research.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\pw-004-2026-12-20-research.pdf"
+  },
+  {
     "id": "kjv-research-031",
     "source": "research/sources/PW000_What_Scripture_Tells_Us_to_Watch_Source.docx",
     "sha256": "f494216ba554fb43441e68b50a934c5c71b43e9e69252787109601f2f85d4f4c",
