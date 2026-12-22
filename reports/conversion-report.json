@@ -686,6 +686,27 @@
     "errors": []
   },
   {
+    "id": "kjv-research-052",
+    "source": "research/sources/WOE_The_Divine_Warnings_of_Scripture_Complete_Research.docx",
+    "sha256": "d3e4e60cd93308579004fd7e044439f446494e22539b3c7c90cd70e81113912e",
+    "converterVersion": "1",
+    "pandocVersion": "pandoc 3.14",
+    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
+    "htmlOk": true,
+    "markdownOk": true,
+    "pdfOk": true,
+    "htmlRatio": 1.042,
+    "tablesExpected": 149,
+    "tablesFound": 149,
+    "media": [],
+    "skipped": false,
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\woe-the-divine-warnings-of-scripture-complete-research.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\woe-the-divine-warnings-of-scripture-complete-research.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\woe-the-divine-warnings-of-scripture-complete-research.pdf"
+  },
+  {
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
