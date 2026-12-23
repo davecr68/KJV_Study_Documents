@@ -6077,18 +6077,49 @@
       "pdfPath": "publications/pdf/galatians-complete-study-chapters-01-50.pdf",
       "markdownPath": "publications/markdown/galatians-complete-study-chapters-01-50.md",
       "readerPath": "documents/galatians-complete-study-chapters-01-50/",
-      "youtubeURL": "",
+      "youtubeURL": "https://www.youtube.com/watch?v=urFZgg50lbQ",
       "playlistURL": "https://www.youtube.com/playlist?list=PLZB0trk2p6Qw",
-      "audioTitle": "Galatians: Liberty, Bondage and Grace | A Six-Part KJV Bible Study",
+      "audioTitle": "Galatians 1/6 | The Gospel Under Attack | KJV Bible Study",
       "audioDescription": "",
-      "episodes": [],
+      "episodes": [
+        {
+          "number": "1",
+          "title": "Galatians 1/6 | The Gospel Under Attack | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=urFZgg50lbQ"
+        },
+        {
+          "number": "2",
+          "title": "Galatians 2/6 | The Law, the Promise and the Inheritance | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=mdrVTvn1BqM"
+        },
+        {
+          "number": "3",
+          "title": "Galatians 3/6 | Entangled Again | What Does Fallen From Grace Mean? | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=JgGQFX7_Z28"
+        },
+        {
+          "number": "4",
+          "title": "Galatians 4/6 | The Battle Between Flesh and Spirit | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=DH3sd5IUle8"
+        },
+        {
+          "number": "5",
+          "title": "Galatians 5/6 | Restoration and Redemption | The Blood of Christ | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=D0_sTH7XTd0"
+        },
+        {
+          "number": "6",
+          "title": "Galatians 6/6 | Can Salvation Be Lost? | Assurance, Apostasy and Return | KJV Bible Study",
+          "youtubeURL": "https://www.youtube.com/watch?v=DW647o8ugB8"
+        }
+      ],
       "episodeNumber": "",
       "previousFilenames": [],
       "seriesTitle": "",
-      "dateAdded": "",
-      "dateUpdated": "",
-      "dateAddedBasis": "",
-      "dateUpdatedBasis": "",
+      "dateAdded": "2026-12-23",
+      "dateUpdated": "2026-12-23",
+      "dateAddedBasis": "git-first-commit",
+      "dateUpdatedBasis": "git-last-commit",
       "version": "",
       "status": "Published",
       "sha256": "4feae2b4d6a6574e8db6a4bde80b65353d4623e90afafd57ad36f17a8b8cb428",
