@@ -182,6 +182,27 @@
     "errors": []
   },
   {
+    "id": "kjv-research-053",
+    "source": "research/sources/Galatians_Complete_Study_Chapters_01-50.docx",
+    "sha256": "4feae2b4d6a6574e8db6a4bde80b65353d4623e90afafd57ad36f17a8b8cb428",
+    "converterVersion": "1",
+    "pandocVersion": "pandoc 3.14",
+    "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
+    "warnings": [],
+    "errors": [],
+    "htmlOk": true,
+    "markdownOk": true,
+    "pdfOk": true,
+    "htmlRatio": 1.0,
+    "tablesExpected": 0,
+    "tablesFound": 0,
+    "media": [],
+    "skipped": false,
+    "html": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\html\\galatians-complete-study-chapters-01-50.html",
+    "markdown": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\markdown\\galatians-complete-study-chapters-01-50.md",
+    "pdf": "\\\\192.168.1.11\\dbcross\\Development\\2026-kjv-docs-git\\publications\\pdf\\galatians-complete-study-chapters-01-50.pdf"
+  },
+  {
     "converterVersion": "1",
     "pandocVersion": "pandoc 3.14",
     "sofficeVersion": "LibreOffice 26.8 861effc5289d539f15c4c18d1ba8579ffd78728b",
